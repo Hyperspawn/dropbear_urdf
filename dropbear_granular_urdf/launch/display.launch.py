@@ -40,7 +40,7 @@ def generate_launch_description():
         output="screen",
     )
 
-    rviz_config = os.path.join(get_package_share_directory(package_name), "rviz", "dropbear_granular.rviz")
+    rviz_config = os.path.join(get_package_share_directory(package_name), "rviz", "dropbear_granular_rviz.rviz")
 
     rviz2 = Node(
         package="rviz2",
